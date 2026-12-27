@@ -1,4 +1,7 @@
 # Most recent first. `link` is optional.
+- date: "Dec 2026"
+  text: "Released **karun**, an open-source Python toolbox for dense-sampling studies that combine wearable fNIRS, EEG, wristband physiology and EMA (on PyPI and Zenodo)."
+  link: "/research/#software-and-code"
 - date: "Oct 2026"
   text: "Released open-source code on GitHub: the **wnirs** toolbox for wearable fNIRS, analysis code for our *iScience* 2024 paper, and an fNIRS language-mapping task battery."
   link: "/research/#software-and-code"

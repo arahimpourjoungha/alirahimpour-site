@@ -55,7 +55,7 @@ Self-supervised representation learning for fNIRS time series, enabling brain-st
 
 Measuring the brain where people actually live. In a pilot of self-initiated, ambulatory prefrontal fNIRS recordings during everyday activities paired with ecological momentary assessment (98 sessions over 24 days), we examine task- and mood-dependent prefrontal functional connectivity, alongside dense-sampling deep phenotyping in ADHD.
 
-<p class="project-meta"><strong>Tools</strong> Precision Wearable, an open MATLAB toolbox (in development) for dense-sampling analysis of wearable fNIRS and EEG</p>
+<p class="project-meta"><strong>Tools</strong> <a href="https://github.com/arahimpourjoungha/karun">karun</a>, an open-source Python toolbox for densely sampled multimodal wearable data (fNIRS, EEG, wristband physiology and EMA)</p>
 
 </section>
 
@@ -111,7 +111,8 @@ Contributing to community efforts that improve rigor and reproducibility in fNIR
 
 Open-source code from my research, available on GitHub.
 
-<p class="project-meta"><strong>wnirs</strong> Python toolbox for dense-sampling wearable fNIRS, from raw headband light to an int8 model that runs on-device · <a href="https://github.com/arahimpourjoungha/wnirs">GitHub</a></p>
+<p class="project-meta"><strong>karun</strong> Python toolbox for densely sampled, multimodal wearable studies (wearable fNIRS, EEG, wristband physiology and EMA): reliability of within-person change, change detection, within- and between-person coupling, intervention effects separated from time, and simulation-based study planning, with a design gate that refuses analyses the study design cannot support. MIT license · <a href="https://github.com/arahimpourjoungha/karun">GitHub</a> · <a href="https://pypi.org/project/karun/">PyPI</a> · <a href="https://doi.org/10.5281/zenodo.25369996">Zenodo</a></p>
+<p class="project-meta"><strong>wnirs</strong> Python toolbox for dense-sampling wearable fNIRS, from raw headband light to an int8 model that runs on-device. karun builds on wnirs · <a href="https://github.com/arahimpourjoungha/wnirs">GitHub</a> · <a href="https://pypi.org/project/wnirs/">PyPI</a> · <a href="https://doi.org/10.5281/zenodo.25513109">Zenodo</a></p>
 <p class="project-meta"><strong>ADHD-NFB-iScience2024</strong> Archived analysis code for the Supplementary Section 4 analyses of our <em>iScience</em> 2024 paper · <a href="https://github.com/arahimpourjoungha/ADHD-NFB-iScience2024">GitHub</a> · <a href="https://doi.org/10.1016/j.isci.2024.111087">Paper</a></p>
 <p class="project-meta"><strong>LanguageMapping-fNIRS-Tasks</strong> Task battery of four covert language tasks in a block design, for language lateralization with fNIRS · <a href="https://github.com/arahimpourjoungha/LanguageMapping-fNIRS-Tasks">GitHub</a></p>
 
